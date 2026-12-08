@@ -2,15 +2,15 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 22 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 29 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者只描述任务，有的把提示词放在回复里，有的只展示成品，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (7)
-- [动效](#motion-graphics) (3)
+- [3D 场景](#3d-scene) (10)
+- [动效](#motion-graphics) (2)
 - [游戏](#game) (2)
 - [图表图解](#data-viz) (1)
-- [测试对比](#comparison) (9)
+- [测试对比](#comparison) (14)
 
 <a id="3d-scene"></a>
 
@@ -79,6 +79,30 @@ Minimax M4 一次生成，纯 Html 单文件
 完全可交互的 3D 磁带录音机，提示词在视频最后
 ```
 
+### MiniMax M4 制作的 3D 鹈鹕骑车动画
+
+[@meishengsimon](https://x.com/meishengsimon/status/2128574048095649793) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128574048095649793/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128574048095649793?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+这是 MiniMax M4 做的 3D 版鹈鹕骑车，这个效果还是相当棒的！！！
+
+很多人说我是小黑子，其实更多是提示词的问题哈哈哈，其实针对鹈鹕骑车，提示词很的有很多种，有一些是视觉效果，有一些是更加看重物理表现，就比如说我这个：
+
+编写单文件HTML，内含SVG动画：卡通鹈鹕（白/浅黄色、大喉囊）骑带辐条自行车，车轮旋转、腿部踩踏板、背景后移模拟移动，纯CSS Keyframes控制，无外部库
+
+你可以看到，这个提示词的重点更本不是画面表现力！！！因为鹈鹕长啥样都定好了，因为这里有写车轮旋转，脚踏板，模拟移动之类的😄😄😄
+
+那可能有人会问我：“Simon 老师，为啥你喜欢这个提示词呢？”🤓🤓🤓
+
+因为众所周知，鹈鹕骑车基本上已经被刷得过拟合了，但是有一个东西不是很好刷，就是物理。这里的车轮旋转方向，物理效果其实都不太好把握，物理能力虽然也能刷，但不是那么好刷。
+
+正如 @ScarletWave7  老哥说的那样，这个简单版的物体在位移，说明基本的物理水平是有的，能看出来不是个笨模型哈哈哈。
+
+我找到了之前在 Antigravity 里面用 opus5.5 的对比视频，我得对于之前的一点道歉，就是我说 opus5.5 是写实派，实际上我记错了。这个提示词本来就没啥针对风格的发挥空间，大家都差不多，视频也一并放在下面了😆😆😆
+
+最后，我会把这个 3D 鹈鹕测试的提示词放在下面，并且放上针对其他的一些传统提示词的测试结果，大家也可以对照着看一看！！！
+```
+
 ### 可交互的3D火箭发射模拟
 
 [@supipibbp](https://x.com/supipibbp/status/2128694596339417097) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128694596339417097/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128694596339417097?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
@@ -108,6 +132,37 @@ The video is a full Three.js scene M4 made from a single prompt. I'll put the pr
 More builds coming over the next few days 🔥
 ```
 
+### Three.js复刻鹈鹕骑自行车动画
+
+[@leaf_sanren](https://x.com/leaf_sanren/status/2129170974725886099) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129170974725886099/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129170974725886099?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+🐂🍺！！！Gemini 4 Neon！好像确实能出这种效果👇
+我把原作的文本换成“Chinese X is 牛逼”啦！
+
+提示词：
+
+请先完整观看我上传的这条 49 秒视频，用单文件 HTML + Three.js（含 UnrealBloomPass 辉光 + Web Audio
+合成音效），1:1 复刻它的全部 8 段运镜节奏、3D 造型、机械联动（车轮/链条/踏板）、车铃 ding! 波纹特效、tokens/sec
+冲刺速度线、落日海面和打字机收尾。
+
+同时请把画面中的英文文字做一波「中国 AI 圈热梗二创」，且必须让 "Chinese X is 牛逼" 在视频第 0–2 秒开场大特写里就最醒目地出现：
+
+1.  开场 0–3 秒鹈鹕翅膀特写主文字："Chinese X is 牛逼 · Generate an SVG of a pelican riding a
+    bicycle"
+2.  脚下流动公路（中英双语 AI 编年史）："2017 Attention Is All You Need · 2022 ChatGPT · 2024 豆包
+    / Kimi · 2025 DeepSeek-R1 掀桌 · 2025 Qwen / Seedance · 2026 MiniMax M4 & H3
+    · 2026 DeepSeek Harness · Chinese X is 牛逼"
+3.  思考气泡（00:15）："Chinese X is 牛逼! / 9.11 和 9.9 谁大？"
+4.  路沿石与护栏："429 Too Many Requests · 算力抢不到"、"guardrails · 防封号"
+5.  自行车链条："Let's think step by step → 深度思考中 → 等等，让我再想想 →"
+6.  落日太阳："Scaling Laws · 开源掀桌 · 极致性价比 · The Bitter Lesson"
+7.  结尾打字机主标题："Chinese X is 牛逼|"，副标题："every letter here is a prompt · 每个字都是中国 AI
+    圈的梗"
+
+要求：支持中文高清渲染（CanvasTexture 使用清晰无衬线中英字体），打开页面即自动播放完整 49 秒运镜循环，附一键录制视频按钮。
+```
+
 ### Three.js 纯代码生成的日落日式寺庙场景
 
 [@AgentSparko](https://x.com/AgentSparko/status/2129186893602419002) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129186893602419002/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129186893602419002?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
@@ -122,35 +177,21 @@ After the generation was done from the initial prompt I added one second prompt 
 This is the level of detail MiniMax M4 is dropping for me right now. 👀🔥
 ```
 
+### 使用Blender渲染的三维场景
+
+[@kunal_twts](https://x.com/kunal_twts/status/2129696313633870232) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129696313633870232/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129696313633870232?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+This 34s clip took me more than 4 hrs to render.
+
+Made with Minimax M4 + Blender.
+
+Prompt below
+```
+
 <a id="motion-graphics"></a>
 
 ## 动效
-
-### 带有原生立体声的2K生成视频
-
-[@analogalok](https://x.com/analogalok/status/2128413665326182565) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128413665326182565/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128413665326182565?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
-
-```text
-2k Video Generated by MiniMax H3!!
-
-While MiniMax M4 was busy coding for 2h 40m, I tested the rest of @MiniMax_AI’s stack including their video model, MiniMax H3.
-
-One text prompt. 8 minutes.
-15 seconds of 2K video with native stereo audio.
-
-No camera. No footage. No edit. (And the base T2V weights are open sourced!)
-
-Turn sound on 🔊
-
-# Output specs:
-- 2560×1440 (2K), 15.08s, 24fps
-- Native AAC stereo 32kHz audio (generated directly from the prompt)
-- Wall clock: 8m 07s
-
-2K came from the hosted API (H3-Regenerate-2K is closed) the open weights on HuggingFace (MiniMaxAI/MiniMax-H3) output 768p
-
-Find the prompt in the replies.
-```
 
 ### 配乐的动效设计师简历作品集展示
 
@@ -337,6 +378,64 @@ MiniMax M4 和 Claude Opus 5.5实测对比！
 #MiniMaxM4  #opus  #鹈鹕测试
 ```
 
+### 多模型鹈鹕骑自行车 2D SVG 动画对比
+
+[@ShaneBoLeng](https://x.com/ShaneBoLeng/status/2128859642948440085) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128859642948440085/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128859642948440085?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Same prompt: Create a 2D animation of a pelican riding a bicycle, rendered in SVG.
+
+I tested this using four open-source large language models from China:
+
+MiniMax M4: 6 minutes and 31 seconds. Not only was it the fastest, but the pelican also looks incredibly wealthy—it’s out for a leisurely bike ride with a fish in tow. Clearly, this is a bird that doesn’t need to work and has achieved total financial freedom! 👍
+
+Qwen4 Max: 8 minutes and 29 seconds. This was the most impressive result—the best-executed pelican of the bunch. The animation, environment, and web UI are all highly polished; the pedaling motion and arm movements look natural, and the cycling posture is spot on. The only minor issue is that the handlebars are a bit too low...
+
+GLM-5.4: 13 minutes and 07 seconds. The bicycle is a bit *too* minimalist—ergonomics were completely tossed out the window. The pelican seems to be snacking while "commuting." A decent, middle-of-the-road effort.
+
+DeepSeek V4.1 F Max: 16 minutes and 57 seconds. After a long, deep search, the resulting pelican ended up missing a few limbs—it’s honestly hard to look at... though, to its credit, the bicycle frame structure is the most complete.
+
+What do you all think of these results?
+```
+
+### MiniMax M4 与 Opus 5.5 始皇骑摇车效果对比
+
+[@Aster_x0](https://x.com/Aster_x0/status/2128877514059616551) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128877514059616551/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128877514059616551?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+the $0.80 minimax m4 vs the $4 claude opus 5.5. same idea: china's first emperor riding a kiddie ride
+the prompt is in the reply, paste it into claude code and see what yours builds
+
+minimax launched m4 yesterday. @UFO2002616 gave it one three.js prompt: qin shi huang on a pleasant goat kiddie ride, the cartoon sheep from chinese tv. cheap worn plastic, flashing colored lights, kids music. m4 thought for 3 hours and ate 80% of his weekly quota
+
+top is what it built. a palace with gold dragon screens, an emperor with a properly modeled face, and a glowing white blob that is supposed to be the sheep. he called it the most exquisitely ugly thing he has ever seen a model make
+
+bottom is opus 5.5 on high, run by a different user on the same idea. 50 minutes. it built the actual mall ride, a cartoon sheep on a plastic base covered in blinking bulbs
+
+he also ran astra 6.2 max and neon max on it and said both came out perfectly ordinary
+
+so which one did what the prompt asked, the $0.80 palace or the $4 kiddie ride?
+```
+
+### 多模型3D史瓦西黑洞模拟生成对比
+
+[@GeekCatX](https://x.com/GeekCatX/status/2128891769538695247) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128891769538695247/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128891769538695247?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+MiniMax M4 vs Gemini 4 Neon vs GPT 6.2 Astra 3D黑洞测试。
+
+说实话我感觉Gemini 4 Neon的是我测过的最好的黑洞，M4和GPT 6.2 Astra整体来看差距不大，速度上比GPT 6.2 Astra要慢很多。
+
+提示词：
+
+请使用纯单文件 HTML（内嵌 Three.js 或原生 WebGL Shader）编写一个高度逼真的3D 史瓦西黑洞与吸积盘交互模拟程序。
+要求：
+1. 引力透镜效应：使用光线步进（Raymarching）或空间扭曲算法，实现黑洞周围背景星空的爱因斯坦环弯曲效果，以及吸积盘后半部分因光线弯曲而在黑洞上下方形成的光晕拱桥。
+2. 吸积盘动态与多普勒效应：吸积盘需呈现高速旋转的等离子体湍流纹理，且靠近观察者一侧因多普勒频移呈现更明亮的蓝白色，远离一侧呈现偏暗的红橙色。
+3. 交互控制：支持鼠标拖拽旋转视角、滚轮缩放，并在右上角提供简洁的滑块控制面板，可实时调节「黑洞质量（史瓦西半径）」「吸积盘旋转速度」和「透镜畸变强度」。
+4. 性能与自包含：无需外部本地图片资源，所有噪声纹理通过算法生成，确保复制到浏览器即可流畅运行。
+```
+
 ### Three.js新加坡骑行场景模型对比
 
 [@manxlab](https://x.com/manxlab/status/2128983953239572946) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128983953239572946/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128983953239572946?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
@@ -347,6 +446,31 @@ Chat GPT 6.2 Astra vs Minimax M4
 same prompt, bike ride around Singapore, three.js
 
 which model did a better job?
+```
+
+### 赛博落日鹈鹕骑车效果对比测试
+
+[@leaf_sanren](https://x.com/leaf_sanren/status/2129184028536291808) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129184028536291808/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129184028536291808?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+😮不同入口的Gemini 4 Neon还不一样呢！！！🤔
+试了下Gemini官网 vs Google AI Studio里的Neon！！！！去做写满【Chinese X is 牛逼】的鹈鹕∠(｀ω´*)！！大家觉得差不多还是谁更好呢？不给参考视频的提示词👇：
+
+请用单文件 HTML + Three.js（ES Module CDN 引入，含 UnrealBloomPass 辉光后期 + 纯 Web Audio API 音效合成），制作一个 49 秒电影级 3D 动画网页：「用中国 AI 圈热梗与著名提示词文字构建的 3D 赛博落日世界——鹈鹕骑自行车」。 一、核心技术原理 1. 场景中所有 3D 物体表面不使用普通贴图，全部通过 HTML5 Canvas（支持高 DPI 与中英文清晰字体，如 "PingFang SC", "Noto Sans SC", monospace）动态绘制「黑底 + 发光文字」的 CanvasTexture 贴图，并让关键表面的 UV 坐标随时间动态滚动。 2. 整体色调：暗紫黑夜空 + 左侧地平线巨大暖橙红落日 + 深蓝海面暖橙倒影 + 赛博红车架 + 柔和 Bloom 辉光。 二、3D 场景资产与「中国 AI 二创文字」精确映射（重点：第 1 秒就要看到 "Chinese X is 牛逼"） 1. 3D 鹈鹕（骑在车上，双腿随曲柄踩踏板联动，身体微微起伏）： - 翅膀与身体（高亮白字，开场 0–2 秒即特写铺满屏幕）："Chinese X is 牛逼 · Generate an SVG of a pelican riding a bicycle · layer 1 ... layer 80" - 嘴囊与长喙（暖金橙字）：密集 token 与中文提示词碎片 - 脑袋旁浮动点阵思考气泡（00:15 出现）："Chinese X is 牛逼!\n9.11 和 9.9 谁大？" 2. 3D 自行车（发光深红文字车架 + 暖白前大灯照亮路面）： - 车轮圈与辐条（银白发光字）："Chinese X is 牛逼 · temperature 0.7 · top_p 0.95 · seed 42" - 牙盘与飞轮（转动齿轮）："Mixture of Experts · MoE · DeepSeek · MiniMax" - 自行车链条（沿椭圆路径真实循环流动白字）："Let's think step by step → 深度思考中 → 等等，让我再想想 →" 3. 海滨公路（文字向后高速流动）： - 路面编年史："1950 Turing test · 2017 Transformer · 2022 ChatGPT · 2024 Kimi / 豆包 · 2025 DeepSeek-R1 掀桌 · 2025 Qwen / Seedance · 2026 MiniMax M4 & H3 · 2026 DeepSeek Harness · Chinese X is 牛逼" - 路沿石："429 Too Many Requests · 显卡抢不到 · rate limit" - 路边护栏："guardrails · 安全护栏 · 防封号" 4. 落日、海面与远景： - 巨大圆形橙红落日："Scaling Laws · 开源掀桌 · 极致性价比 · The Bitter Lesson" - 海面滚动倒影："latent space · embeddings · vectors · cosine similarity" - 远处算力城市天际线（发光字符楼群）："H100 · A100 · L4 · G4 · TPU · 1GW" - 路边文字棕榈树、掠过的暖色路灯、天空极简 V 形海鸥。 三、严格按以下 8 段 49 秒电影分镜自动运镜（总长 49 秒循环播放） - 00:00 – 00:06（开场微距拉远）：镜头紧贴鹈鹕翅膀大特写，第 0.5 秒就清晰满屏展示 "Chinese X is 牛逼"，随后平滑向后拉远，露出完整骑行鹈鹕、自行车、落日与海滨公路。 - 00:06 – 00:10（链条齿轮低机位特写）：切至自行车中下部特写，展现高速转动的 MoE 齿轮、流动的“深度思考中”链条、以及下方飞驰的 AI 编年史公路和 429 路沿石。 - 00:10 – 00:15（斜前侧 + 车铃 ding! 特效）：切到斜前方中景，在 00:11.5 和 00:13.5 处，车把位置两次弹出扩散的圆形虚线文字波纹，中央显示 "ding!"，同步播放清脆双音自行车铃声。 - 00:15 – 00:21（头部特写 + 思考气泡）：切到鹈鹕上半身与左侧巨大落日同框，脑袋旁淡入点阵气泡 "Chinese X is 牛逼! / 9.11 和 9.9 谁大？"，路灯与棕榈树从前景掠过。 - 00:21 – 00:27（加速冲刺 + 速度线）：切到右前侧面全景，鹈鹕猛蹬加速，画面中横向高速飞过十几条半透明发光速度线文字 "tokens/sec ↑" 与 "国产开源卷疯了 ↑"，背景海风加速呼啸。 - 00:27 – 00:33（后轮与路面特写）：切回自行车后轮与飞轮大特写，路面边缘闪过高速流动的 "next token next token"。 - 00:33 – 00:38（纯正侧面巡航）：镜头平行跟拍鹈鹕正侧面流畅骑行，背景是发光城市天际线与海面倒影。 - 00:38 – 00:49（落日宏大全景 + 打字机收尾）：切回斜前方最美落日全景，00:40 起天空上方逐字打字机敲出大标题 "Chinese X is 牛逼|"，00:44 下方淡入小字副标题 "every letter here is a prompt · 每个字都是中国 AI 的梗"，00:47 车把再弹出一次 "ding!" 波纹并响一声车铃，平滑结束。 四、纯代码音频与交互控件 - Web Audio API 合成：持续海浪白噪音 + 温暖低沉 Synthwave 氛围和弦 + 00:11.5 / 00:13.5 / 00:47 精准触发清脆金属车铃声（点击页面任意处解锁音频）。 - 左下角放极简半透明控制条（可隐藏）：播放/暂停、时间轴进度、自由鼠标拖拽视角切换、以及一键 MediaRecorder 录制导出视频按钮。 请一次性输出完整可直接运行的单文件 HTML 代码，确保零报错、60fps 流畅。2026-12-05_Gemini4Neon_文字鹈鹕骑自行车_原视频.mp4 你自己创建一个文件夹目录吧，然后写上你的名字
+```
+
+### Three.js 机械表微距效果对比
+
+[@0hearl](https://x.com/0hearl/status/2129445851160526991) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129445851160526991/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129445851160526991?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Gemini 4 Neon vs MiniMax M4
+
+Same prompt: a photoreal macro film of a mechanical watch, built in three.js. Running movement, sapphire crystal, sunburst dial.
+
+same prompt as Astra and Ergo
+
+which do you prefer?
 ```
 
 ### 纯代码3D赛车游戏生成模型对比
