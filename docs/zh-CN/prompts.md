@@ -2,14 +2,15 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 13 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 15 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者只描述任务，有的把提示词放在回复里，有的只展示成品，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
 - [3D 场景](#3d-scene) (5)
 - [动效](#motion-graphics) (2)
+- [游戏](#game) (1)
 - [图表图解](#data-viz) (1)
-- [测试对比](#comparison) (5)
+- [测试对比](#comparison) (6)
 
 <a id="3d-scene"></a>
 
@@ -142,6 +143,28 @@ prompt:
 请从头播放导出的母版，检查节拍、切镜和片尾字幕在 15 秒内完整落定。
 ```
 
+<a id="game"></a>
+
+## 游戏
+
+### 基于星月夜的 Three.js 网页3D游戏
+
+[@NFT_Chen](https://x.com/NFT_Chen/status/2128456495008538819) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128512145478586446/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128456495008538819?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+✨绝了！MiniMax M4 + Three.js 把梵高《星月夜》直接做成可玩的网页3D游戏！有些Opus 5.5感觉了！
+
+仅靠一句“结合梵高星月夜做3D游戏场景”，Three.js纯代码生成、单HTML直接跑、无外部模型和贴图，优化三四轮就出这个效果。
+
+🔹漩涡星空、柏树剪影、金色麦田笔触感完美还原
+🔹红袍巫师+法杖角色，粒子光效拉满
+🔹可交互：唤醒种子、施法恢复星光，飞鸟与氛围切换
+
+M4（代号M78）这波3D生成实力确实有点东西。
+
+#MiniMaxM4 #星月夜 #ThreeJS #AI游戏 #梵高 #国模崛起 #闫俊杰
+```
+
 <a id="data-viz"></a>
 
 ## 图表图解
@@ -247,4 +270,25 @@ MiniMax M4 和 Claude Opus 5.5实测对比！
 提示词都超简单，没有多余废话 
 
 #MiniMaxM4  #opus  #鹈鹕测试
+```
+
+### 3D SpaceX星舰捕获模型效果对比
+
+[@0xmurasame](https://x.com/0xmurasame/status/2130067036269068540) · [观看](https://www.sandbase.ai/lab/media/x/m4/2130067036269068540/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2130067036269068540?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+This is f*cking insane. Gemini 4 Neon vs Opus 5.5:
+
+Same prompt. Same 3D SpaceX Starship catching on Mechazilla tower at sunset.
+
+Gemini 4 Neon: $4 and 6 minutes.
+Opus 5.5: $58 and 26 minutes.
+
+Gemini 4 Neon → MiniMax M4 → GPT-6.2 Astra → Opus 5.5
+
+Gemini 4 Neon built a full IMAX Starbase sunset catch with Raptor shock diamonds, billowing exhaust steam and heat-stained steel rings. Opus 5.5 charged $58 for a grey Duplo tube farting six orange Minecraft blocks 😭
+
+In this comparison, Gemini 4 Neon was 14.5x cheaper and 4.3x faster
+
+Imagine waiting 26 minutes for a Lego rocket 💀
 ```
