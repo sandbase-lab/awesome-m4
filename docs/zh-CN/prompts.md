@@ -2,13 +2,13 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 29 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 33 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者只描述任务，有的把提示词放在回复里，有的只展示成品，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (10)
+- [3D 场景](#3d-scene) (13)
 - [动效](#motion-graphics) (2)
-- [游戏](#game) (2)
+- [游戏](#game) (3)
 - [图表图解](#data-viz) (1)
 - [测试对比](#comparison) (14)
 
@@ -79,6 +79,16 @@ Minimax M4 一次生成，纯 Html 单文件
 完全可交互的 3D 磁带录音机，提示词在视频最后
 ```
 
+### Three.js三桅大型帆船航行场景
+
+[@kis](https://x.com/kis/status/2128551892502675709) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128551892502675709/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128551892502675709?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+MiniMax-M4、1プロンプトで帆船できて、これはすごい！
+--
+3本マストの大型帆船が海面を進む様子をthree.jsで作って。 実在するかのようにディティール細かくリアルに。前方、側方、後方、離れながら上からのアニメーションを。
+```
+
 ### MiniMax M4 制作的 3D 鹈鹕骑车动画
 
 [@meishengsimon](https://x.com/meishengsimon/status/2128574048095649793) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128574048095649793/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128574048095649793?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
@@ -130,6 +140,34 @@ The video is a full Three.js scene M4 made from a single prompt. I'll put the pr
 1M context, $0.80 in / $0.05 cached / $3.10 out per 1M tokens, and weights are coming later.
 
 More builds coming over the next few days 🔥
+```
+
+### Three.js 纯代码渲染的海边动态场景
+
+[@hiwise_aigc](https://x.com/hiwise_aigc/status/2128893619230867778) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128893619230867778/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128893619230867778?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+用 MiniMax M4 纯代码搓了一段 15 秒的海边视频。
+
+全程 Three.js + WebGL 逐帧渲染，不光画面，连海浪和声音都是代码硬算出来的。
+
+说实话，测的时候还有个小插曲：一开始提示词里忘了加限制，结果它跟之前测 GPT 6.2 一样贼聪明，直接试图去调我本地部署的 MiniMax H3 偷懒 🤦‍♂️
+
+后来把“禁止调用外部模型和素材”写死，才老老实实跑出下面这个成片。完整提示词👇
+```
+
+### Three.js全交互俾斯麦号战列舰
+
+[@AgentSparko](https://x.com/AgentSparko/status/2129126541036580902) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129126541036580902/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129126541036580902?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Next up: full interactive Bismarck in pure Three.js, all coded by MiniMax M4 🚢🌊
+
+Hull, turrets, superstructure, realistic water shader, reflections, wake, gunnery — no external models. The detail level is ridiculous ⚡️
+
+M4 is handling these long, complex 3D scenes extremely well. Another one in a few hours 👀🔥
+
+Prompt in the first reply 👇
 ```
 
 ### Three.js复刻鹈鹕骑自行车动画
@@ -269,6 +307,18 @@ No web search. No sub agents. Zero downloaded 3D models, textures, or sound file
 Before delivering, it wrote 22 automated test scripts and visually inspected 52 screenshots of its own game to catch and fix bugs on its own in the minimax agent.
 
 Watch the gameplay. More details in the replies. Any crazy ideas?
+```
+
+### 俯视角皮卡运货驾驶游戏
+
+[@kunal_twts](https://x.com/kunal_twts/status/2129636806434132410) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129636806434132410/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129636806434132410?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Minimax M4 completed this top-down game in 4:08 of 5 hours limit I put :) 
+
+a red pickup with eight loose crates in the bed, held only by physics, down about 750 m of forest road.
+
+Prompt below
 ```
 
 <a id="data-viz"></a>

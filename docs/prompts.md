@@ -2,13 +2,13 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-29 MiniMax M4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with M4 on SandBase Lab. New to prompting M4? Start with the [prompt guide](prompt-guide.md).
+33 MiniMax M4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with M4 on SandBase Lab. New to prompting M4? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. Some creators describe the task, some put the prompt in a reply and some only show the output: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (10)
+- [3D scenes](#3d-scene) (13)
 - [Motion graphics](#motion-graphics) (2)
-- [Games](#game) (2)
+- [Games](#game) (3)
 - [Charts & diagrams](#data-viz) (1)
 - [Tests & comparisons](#comparison) (14)
 
@@ -79,6 +79,16 @@ Minimax M4 一次生成，纯 Html 单文件
 完全可交互的 3D 磁带录音机，提示词在视频最后
 ```
 
+### Three-masted sailing ship sailing in Three.js
+
+[@kis](https://x.com/kis/status/2128551892502675709) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2128551892502675709/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2128551892502675709?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+MiniMax-M4、1プロンプトで帆船できて、これはすごい！
+--
+3本マストの大型帆船が海面を進む様子をthree.jsで作って。 実在するかのようにディティール細かくリアルに。前方、側方、後方、離れながら上からのアニメーションを。
+```
+
 ### 3D pelican riding a bicycle animation
 
 [@meishengsimon](https://x.com/meishengsimon/status/2128574048095649793) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2128574048095649793/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2128574048095649793?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
@@ -130,6 +140,34 @@ The video is a full Three.js scene M4 made from a single prompt. I'll put the pr
 1M context, $0.80 in / $0.05 cached / $3.10 out per 1M tokens, and weights are coming later.
 
 More builds coming over the next few days 🔥
+```
+
+### A code-generated seaside scene in Three.js
+
+[@hiwise_aigc](https://x.com/hiwise_aigc/status/2128893619230867778) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2128893619230867778/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2128893619230867778?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+用 MiniMax M4 纯代码搓了一段 15 秒的海边视频。
+
+全程 Three.js + WebGL 逐帧渲染，不光画面，连海浪和声音都是代码硬算出来的。
+
+说实话，测的时候还有个小插曲：一开始提示词里忘了加限制，结果它跟之前测 GPT 6.2 一样贼聪明，直接试图去调我本地部署的 MiniMax H3 偷懒 🤦‍♂️
+
+后来把“禁止调用外部模型和素材”写死，才老老实实跑出下面这个成片。完整提示词👇
+```
+
+### Interactive Bismarck battleship in Three.js
+
+[@AgentSparko](https://x.com/AgentSparko/status/2129126541036580902) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2129126541036580902/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2129126541036580902?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Next up: full interactive Bismarck in pure Three.js, all coded by MiniMax M4 🚢🌊
+
+Hull, turrets, superstructure, realistic water shader, reflections, wake, gunnery — no external models. The detail level is ridiculous ⚡️
+
+M4 is handling these long, complex 3D scenes extremely well. Another one in a few hours 👀🔥
+
+Prompt in the first reply 👇
 ```
 
 ### Pelican riding a bicycle Three.js recreation
@@ -269,6 +307,18 @@ No web search. No sub agents. Zero downloaded 3D models, textures, or sound file
 Before delivering, it wrote 22 automated test scripts and visually inspected 52 screenshots of its own game to catch and fix bugs on its own in the minimax agent.
 
 Watch the gameplay. More details in the replies. Any crazy ideas?
+```
+
+### Top-down pickup truck driving game
+
+[@kunal_twts](https://x.com/kunal_twts/status/2129636806434132410) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2129636806434132410/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2129636806434132410?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Minimax M4 completed this top-down game in 4:08 of 5 hours limit I put :) 
+
+a red pickup with eight loose crates in the bed, held only by physics, down about 750 m of forest road.
+
+Prompt below
 ```
 
 <a id="data-viz"></a>
