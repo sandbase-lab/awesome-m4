@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-33 MiniMax M4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with M4 on SandBase Lab. New to prompting M4? Start with the [prompt guide](prompt-guide.md).
+34 MiniMax M4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with M4 on SandBase Lab. New to prompting M4? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. Some creators describe the task, some put the prompt in a reply and some only show the output: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -10,7 +10,7 @@ Each entry quotes the creator's post as published on X. Some creators describe t
 - [Motion graphics](#motion-graphics) (2)
 - [Games](#game) (3)
 - [Charts & diagrams](#data-viz) (1)
-- [Tests & comparisons](#comparison) (14)
+- [Tests & comparisons](#comparison) (15)
 
 <a id="3d-scene"></a>
 
@@ -572,4 +572,26 @@ Gemini 4 Neon built a full IMAX Starbase sunset catch with Raptor shock diamonds
 In this comparison, Gemini 4 Neon was 14.5x cheaper and 4.3x faster
 
 Imagine waiting 26 minutes for a Lego rocket 💀
+```
+
+### Rendering baby alpaca hair across AI models
+
+[@Tetriss112](https://x.com/Tetriss112/status/2130378941437247693) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2130378941437247693/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2130378941437247693?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+THE HARDEST THING FOR AI TO DRAW ISN'T A FACE. IT'S HAIR.
+
+So I gave Fable 5.2 and MiniMax M4 the same prompt: a fluffy baby alpaca where every hair has to look real up close. Pet him, blow wind through him, shear him, zoom in until you see single strands.
+
+Max reasoning. One shot each. Zero fixes.
+
+FABLE 5.2 · 43 min · ~$7
+It actually drew the hair. About 150,000 strands, one by one. Dense at the roots, thin at the tips, curly, glowing in the back light. Pet him and the wool parts under your hand and springs back. Shear him and soft tufts fall to the floor.
+
+MINIMAX M4 · 34 min · ~$2
+From far away it looks fine. Zoom in and the wool turns into stiff spikes, his eyes go blank white when you pet him, and the sheared wool lands as one flat rug. I'm still not sure what animal that is.
+
+Hair is where you see if a model understands what it's drawing.
+
+Fable 5.2 nailed it. MiniMax M4 is still figuring out what hair is.
 ```

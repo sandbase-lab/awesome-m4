@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 33 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 34 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者只描述任务，有的把提示词放在回复里，有的只展示成品，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -10,7 +10,7 @@
 - [动效](#motion-graphics) (2)
 - [游戏](#game) (3)
 - [图表图解](#data-viz) (1)
-- [测试对比](#comparison) (14)
+- [测试对比](#comparison) (15)
 
 <a id="3d-scene"></a>
 
@@ -572,4 +572,26 @@ Gemini 4 Neon built a full IMAX Starbase sunset catch with Raptor shock diamonds
 In this comparison, Gemini 4 Neon was 14.5x cheaper and 4.3x faster
 
 Imagine waiting 26 minutes for a Lego rocket 💀
+```
+
+### 对比不同AI模型渲染羊驼毛发效果
+
+[@Tetriss112](https://x.com/Tetriss112/status/2130378941437247693) · [观看](https://www.sandbase.ai/lab/media/x/m4/2130378941437247693/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2130378941437247693?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+THE HARDEST THING FOR AI TO DRAW ISN'T A FACE. IT'S HAIR.
+
+So I gave Fable 5.2 and MiniMax M4 the same prompt: a fluffy baby alpaca where every hair has to look real up close. Pet him, blow wind through him, shear him, zoom in until you see single strands.
+
+Max reasoning. One shot each. Zero fixes.
+
+FABLE 5.2 · 43 min · ~$7
+It actually drew the hair. About 150,000 strands, one by one. Dense at the roots, thin at the tips, curly, glowing in the back light. Pet him and the wool parts under your hand and springs back. Shear him and soft tufts fall to the floor.
+
+MINIMAX M4 · 34 min · ~$2
+From far away it looks fine. Zoom in and the wool turns into stiff spikes, his eyes go blank white when you pet him, and the sheared wool lands as one flat rug. I'm still not sure what animal that is.
+
+Hair is where you see if a model understands what it's drawing.
+
+Fable 5.2 nailed it. MiniMax M4 is still figuring out what hair is.
 ```

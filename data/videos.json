@@ -4298,6 +4298,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129928658936610978"
  },
  {
+  "id": "2129940962759823614",
+  "title": "Comparison of AI models generating a ski game",
+  "title_zh": "AI模型生成滑雪游戏的对比测试",
+  "category": "comparison",
+  "author": {
+   "handle": "CanopyWave_AI",
+   "name": "Canopy Wave"
+  },
+  "postUrl": "https://x.com/CanopyWave_AI/status/2129940962759823614",
+  "createdAt": "2026-12-07T14:07:52.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129940962759823614/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129940962759823614/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129940962759823614"
+ },
+ {
   "id": "2129945207924036069",
   "title": "A generative video created with Claude Code",
   "title_zh": "使用Claude Code生成的AI视频测试",
@@ -4855,5 +4873,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2130360088762204360/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2130360088762204360"
+ },
+ {
+  "id": "2130378941437247693",
+  "title": "Rendering baby alpaca hair across AI models",
+  "title_zh": "对比不同AI模型渲染羊驼毛发效果",
+  "category": "comparison",
+  "author": {
+   "handle": "Tetriss112",
+   "name": "Tetriss"
+  },
+  "postUrl": "https://x.com/Tetriss112/status/2130378941437247693",
+  "createdAt": "2026-12-08T19:08:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2130378941437247693/video.mp4",
+  "promptShared": true,
+  "promptText": "THE HARDEST THING FOR AI TO DRAW ISN'T A FACE. IT'S HAIR.\n\nSo I gave Fable 5.2 and MiniMax M4 the same prompt: a fluffy baby alpaca where every hair has to look real up close. Pet him, blow wind through him, shear him, zoom in until you see single strands.\n\nMax reasoning. One shot each. Zero fixes.\n\nFABLE 5.2 · 43 min · ~$7\nIt actually drew the hair. About 150,000 strands, one by one. Dense at the roots, thin at the tips, curly, glowing in the back light. Pet him and the wool parts under your hand and springs back. Shear him and soft tufts fall to the floor.\n\nMINIMAX M4 · 34 min · ~$2\nFrom far away it looks fine. Zoom in and the wool turns into stiff spikes, his eyes go blank white when you pet him, and the sheared wool lands as one flat rug. I'm still not sure what animal that is.\n\nHair is where you see if a model understands what it's drawing.\n\nFable 5.2 nailed it. MiniMax M4 is still figuring out what hair is.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2130378941437247693/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2130378941437247693"
  }
 ]
