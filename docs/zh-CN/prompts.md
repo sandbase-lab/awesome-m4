@@ -2,15 +2,15 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 15 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 18 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者只描述任务，有的把提示词放在回复里，有的只展示成品，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (5)
-- [动效](#motion-graphics) (2)
+- [3D 场景](#3d-scene) (6)
+- [动效](#motion-graphics) (3)
 - [游戏](#game) (1)
 - [图表图解](#data-viz) (1)
-- [测试对比](#comparison) (6)
+- [测试对比](#comparison) (7)
 
 <a id="3d-scene"></a>
 
@@ -26,6 +26,18 @@
 我给 MiniMax M4 的只有一句话：「用 Three.js 做一个主题是《时间的尽头》的 3D 交互网页」。
 太震撼了！
 #MiniMax #MiniMaxM4
+```
+
+### 塌缩成黑洞的WebGPU黄铜太阳系
+
+[@aijoey](https://x.com/aijoey/status/2128463470991425735) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128463470991425735/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128463470991425735?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+MiniMax M4 wrote the code for this. Not an AI video generator. Live WebGPU running in a browser.
+
+I asked it for a candlelit brass solar system whose mainspring snaps and collapses into a black hole. It worked out real planetary gear ratios so Mercury through Saturn actually mesh off one clock, generated the oak desk, brushed brass, and ruby bearings in code, then wrote a black hole shader that bends the 3D room behind it while loose screws get dragged into the horizon.
+
+Every frame is being calculated live.
 ```
 
 ### 涡扇喷气发动机的三维剖面模型
@@ -141,6 +153,20 @@ prompt:
 以 1920×1080、60 fps 输出，配原创节拍，把关键切换落在乐句上，结尾利落收束。
 交付带声音的 MP4 成片。  
 请从头播放导出的母版，检查节拍、切镜和片尾字幕在 15 秒内完整落定。
+```
+
+### 《织物实验室》游戏动态宣传视频
+
+[@liyue_ai](https://x.com/liyue_ai/status/2128696215546257655) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128696215546257655/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128696215546257655?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+讲真，这效果真的太强了🥳🥳🥳
+
+用Minimax M4给我的《织物实验室》做了一个Motion Video。
+
+我只给了一句提示词：
+---
+https://play.liyue.io/filament/ 这是我的游戏主页，你可以先进去详细浏览并操作一下，可截图可二创，我想给这个游戏网站做一个Motion Video，请发挥你天才般的创意做一个炫酷，动感十足，背景音乐卡点的视频。
 ```
 
 <a id="game"></a>
@@ -270,6 +296,20 @@ MiniMax M4 和 Claude Opus 5.5实测对比！
 提示词都超简单，没有多余废话 
 
 #MiniMaxM4  #opus  #鹈鹕测试
+```
+
+### 纯代码3D赛车游戏生成模型对比
+
+[@exploraX_](https://x.com/exploraX_/status/2129472318925652425) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129472318925652425/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129472318925652425?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+🚨 MiniMax M4 vs Claude Opus 5.5
+
+i gave both models the same prompt to build a 3D racing game entirely from code, with zero external 3D assets.
+
+here are the results. which model do you guys think did better?
+
+check the comments for the prompt used.
 ```
 
 ### 3D SpaceX星舰捕获模型效果对比

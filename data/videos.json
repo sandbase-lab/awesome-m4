@@ -55,6 +55,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128336399099187504"
  },
  {
+  "id": "2128341357534351816",
+  "title": "3D Azuchi castle and town in Three.js",
+  "title_zh": "Three.js重现安土城及城下町3D空间",
+  "category": "3d-scene",
+  "author": {
+   "handle": "takamasa045",
+   "name": "伊藤貴將（いとぱん）｜AI創作ラボ 仲間募集中🤝"
+  },
+  "postUrl": "https://x.com/takamasa045/status/2128341357534351816",
+  "createdAt": "2026-12-03T04:11:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128341357534351816/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128341357534351816/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128341357534351816"
+ },
+ {
   "id": "2128354426352173435",
   "title": "A glowing three-tier machine core comparison",
   "title_zh": "发光三层机器核心模型对比",
@@ -127,6 +145,42 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2128398637327954399/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128398637327954399"
+ },
+ {
+  "id": "2128403657976905948",
+  "title": "Zoom from Earth to Statue of Liberty in HTML",
+  "title_zh": "HTML实现的从地球缩放至自由女神像",
+  "category": "3d-scene",
+  "author": {
+   "handle": "analogalok",
+   "name": "Alok"
+  },
+  "postUrl": "https://x.com/analogalok/status/2128403657976905948",
+  "createdAt": "2026-12-03T08:19:10.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/minimax-m3-1-flash/2128403657976905948/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128403657976905948"
+ },
+ {
+  "id": "2128404131509661726",
+  "title": "Walkable snow town at night in Three.js",
+  "title_zh": "单HTML文件构建的可漫步雪夜小镇",
+  "category": "3d-scene",
+  "author": {
+   "handle": "sakatayasha",
+   "name": "Sakata"
+  },
+  "postUrl": "https://x.com/sakatayasha/status/2128404131509661726",
+  "createdAt": "2026-12-03T08:21:03.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128404131509661726/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128404131509661726/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128404131509661726"
  },
  {
   "id": "2128409351773929977",
@@ -292,6 +346,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128425432395452742"
  },
  {
+  "id": "2128435532761853996",
+  "title": "A 3D black hole simulation in Three.js",
+  "title_zh": "Three.js实现的3D黑洞模拟",
+  "category": "3d-scene",
+  "author": {
+   "handle": "CodeByNZ",
+   "name": "NZ"
+  },
+  "postUrl": "https://x.com/CodeByNZ/status/2128435532761853996",
+  "createdAt": "2026-12-03T10:25:50.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128435532761853996/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128435532761853996/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128435532761853996"
+ },
+ {
   "id": "2128437659140006322",
   "title": "A virtual cinema with an interactive film projector",
   "title_zh": "带有交互式电影放映机的虚拟影院",
@@ -383,6 +455,25 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128461855584591937"
  },
  {
+  "id": "2128463470991425735",
+  "title": "A WebGPU Brass Solar System Collapsing into a Black Hole",
+  "title_zh": "塌缩成黑洞的WebGPU黄铜太阳系",
+  "category": "3d-scene",
+  "author": {
+   "handle": "aijoey",
+   "name": "Joey"
+  },
+  "postUrl": "https://x.com/aijoey/status/2128463470991425735",
+  "createdAt": "2026-12-03T12:16:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128463470991425735/video.mp4",
+  "promptShared": true,
+  "promptText": "MiniMax M4 wrote the code for this. Not an AI video generator. Live WebGPU running in a browser.\n\nI asked it for a candlelit brass solar system whose mainspring snaps and collapses into a black hole. It worked out real planetary gear ratios so Mercury through Saturn actually mesh off one clock, generated the oak desk, brushed brass, and ruby bearings in code, then wrote a black hole shader that bends the 3D room behind it while loose screws get dragged into the horizon.\n\nEvery frame is being calculated live.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128463470991425735/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128463470991425735"
+ },
+ {
   "id": "2128465522597720293",
   "title": "A real-time 3D flight through procedural scenery",
   "title_zh": "Three.js实时渲染的程序化3D风景漫游",
@@ -432,7 +523,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128466782675440117/video.mp4",
   "promptShared": false,
-  "featured": 3,
+  "featured": 2,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2128466782675440117/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128466782675440117"
  },
@@ -504,7 +595,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128471303430832192/video.mp4",
   "promptShared": false,
-  "featured": 2,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2128471303430832192/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128471303430832192"
  },
@@ -943,6 +1034,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128511706733388087"
  },
  {
+  "id": "2128516800753352906",
+  "title": "Animation of a pigeon flight",
+  "title_zh": "鸽子飞行动画演示",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "kepochnik",
+   "name": "kepo"
+  },
+  "postUrl": "https://x.com/kepochnik/status/2128516800753352906",
+  "createdAt": "2026-12-03T15:48:45.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128516800753352906/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128516800753352906/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128516800753352906"
+ },
+ {
   "id": "2128517959043698877",
   "title": "A 3D cutaway of a turbofan jet engine",
   "title_zh": "涡扇喷气发动机的三维剖面模型",
@@ -1286,6 +1395,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128543239712235616"
  },
  {
+  "id": "2128546110834876419",
+  "title": "Interactive whisky glass rendered with WebGL2 shaders",
+  "title_zh": "WebGL2着色器实时渲染的可交互威士忌杯",
+  "category": "3d-scene",
+  "author": {
+   "handle": "jino_rohit",
+   "name": "Jino Rohit"
+  },
+  "postUrl": "https://x.com/jino_rohit/status/2128546110834876419",
+  "createdAt": "2026-12-03T17:45:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128546110834876419/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128546110834876419/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128546110834876419"
+ },
+ {
   "id": "2128547768339996894",
   "title": "An interactive 3D cassette tape recorder",
   "title_zh": "完全可交互的3D磁带录音机",
@@ -1359,6 +1486,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128556178926076127"
  },
  {
+  "id": "2128557163740361097",
+  "title": "An interactive 3D steam locomotive in HTML",
+  "title_zh": "纯HTML实现的交互式3D蒸汽机车",
+  "category": "3d-scene",
+  "author": {
+   "handle": "abhinavflac",
+   "name": "Synopsis"
+  },
+  "postUrl": "https://x.com/abhinavflac/status/2128557163740361097",
+  "createdAt": "2026-12-03T18:29:09.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128557163740361097/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128557163740361097/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128557163740361097"
+ },
+ {
   "id": "2128560602037854438",
   "title": "Lighthouse Blender scene generated by two models",
   "title_zh": "两款模型生成灯塔 Blender 场景对比",
@@ -1393,6 +1538,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2128561031811125390/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128561031811125390"
+ },
+ {
+  "id": "2128583593773473993",
+  "title": "Gravel rally racing game in pure JavaScript",
+  "title_zh": "纯JavaScript构建的碎石拉力赛车游戏",
+  "category": "game",
+  "author": {
+   "handle": "exploraX_",
+   "name": "m0h"
+  },
+  "postUrl": "https://x.com/exploraX_/status/2128583593773473993",
+  "createdAt": "2026-12-03T20:14:10.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128583593773473993/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128583593773473993/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128583593773473993"
  },
  {
   "id": "2128588053866233936",
@@ -1449,6 +1612,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128592603335798876"
  },
  {
+  "id": "2128595308141490633",
+  "title": "A Three.js multiplayer chicken flying game",
+  "title_zh": "Three.js小鸡飞行多人游戏",
+  "category": "game",
+  "author": {
+   "handle": "luccacerf",
+   "name": "Lucca Cerf"
+  },
+  "postUrl": "https://x.com/luccacerf/status/2128595308141490633",
+  "createdAt": "2026-12-03T21:00:43.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128595308141490633/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128595308141490633/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128595308141490633"
+ },
+ {
   "id": "2128600052645974282",
   "title": "Rocket launch comparison between two AI models",
   "title_zh": "两款AI模型生成的火箭发射效果对比",
@@ -1465,6 +1646,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2128600052645974282/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128600052645974282"
+ },
+ {
+  "id": "2128608828610752568",
+  "title": "Code-generated video explaining the B300 chip",
+  "title_zh": "用代码生成的B300芯片诞生讲解视频",
+  "category": "explainer",
+  "author": {
+   "handle": "NFT_Chen",
+   "name": "SuSu_酥酥👅"
+  },
+  "postUrl": "https://x.com/NFT_Chen/status/2128608828610752568",
+  "createdAt": "2026-12-03T21:54:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128608828610752568/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128608828610752568/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128608828610752568"
  },
  {
   "id": "2128615551941652583",
@@ -1812,6 +2011,25 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128694932160532572"
  },
  {
+  "id": "2128696215546257655",
+  "title": "Motion video for Filament game website",
+  "title_zh": "《织物实验室》游戏动态宣传视频",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "liyue_ai",
+   "name": "李岳"
+  },
+  "postUrl": "https://x.com/liyue_ai/status/2128696215546257655",
+  "createdAt": "2026-12-04T03:41:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128696215546257655/video.mp4",
+  "promptShared": true,
+  "promptText": "讲真，这效果真的太强了🥳🥳🥳\n\n用Minimax M4给我的《织物实验室》做了一个Motion Video。\n\n我只给了一句提示词：\n---\nhttps://play.liyue.io/filament/ 这是我的游戏主页，你可以先进去详细浏览并操作一下，可截图可二创，我想给这个游戏网站做一个Motion Video，请发挥你天才般的创意做一个炫酷，动感十足，背景音乐卡点的视频。",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128696215546257655/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128696215546257655"
+ },
+ {
   "id": "2128716109310308772",
   "title": "A full Three.js scene from one prompt",
   "title_zh": "单条提示词生成的 Three.js 场景",
@@ -1976,6 +2194,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128751300313522398"
  },
  {
+  "id": "2128756693643264461",
+  "title": "Procedural drone swarm animation in WebGPU",
+  "title_zh": "WebGPU程序化无人机群动画短片",
+  "category": "3d-scene",
+  "author": {
+   "handle": "aijoey",
+   "name": "Joey"
+  },
+  "postUrl": "https://x.com/aijoey/status/2128756693643264461",
+  "createdAt": "2026-12-04T07:42:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128756693643264461/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128756693643264461/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128756693643264461"
+ },
+ {
   "id": "2128786014760013898",
   "title": "Nutcracker generation comparison between M4 and Opus",
   "title_zh": "M4与Opus生成胡桃夹子对比",
@@ -2066,6 +2302,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128819075727884586"
  },
  {
+  "id": "2128823635507089894",
+  "title": "Video editing comparison between M4 and Opus",
+  "title_zh": "M4与Opus视频剪辑效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "LirianSu",
+   "name": "Lirian Su"
+  },
+  "postUrl": "https://x.com/LirianSu/status/2128823635507089894",
+  "createdAt": "2026-12-04T12:08:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2128823635507089894/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2128823635507089894/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128823635507089894"
+ },
+ {
   "id": "2128844474113794489",
   "title": "Alan Turing portrait formed by 100,000 particles",
   "title_zh": "十万粒子汇聚而成的图灵肖像",
@@ -2102,6 +2356,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2128927103462834624"
  },
  {
+  "id": "2129047047756186020",
+  "title": "Three.js jelly beach comparison between two models",
+  "title_zh": "两款模型Three.js果冻海滩生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "cfenghub",
+   "name": "CF长风"
+  },
+  "postUrl": "https://x.com/cfenghub/status/2129047047756186020",
+  "createdAt": "2026-12-05T02:55:46.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129047047756186020/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129047047756186020/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129047047756186020"
+ },
+ {
   "id": "2129078548581478625",
   "title": "Video editing comparison across three models",
   "title_zh": "三款大模型视频剪辑能力对比",
@@ -2118,6 +2390,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2129078548581478625/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129078548581478625"
+ },
+ {
+  "id": "2129175930903904460",
+  "title": "A 3D robot rendered entirely in Three.js code",
+  "title_zh": "纯Three.js代码渲染的3D机器人",
+  "category": "comparison",
+  "author": {
+   "handle": "shmopixbzn",
+   "name": "shmopix"
+  },
+  "postUrl": "https://x.com/shmopixbzn/status/2129175930903904460",
+  "createdAt": "2026-12-05T11:27:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129175930903904460/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129175930903904460/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129175930903904460"
  },
  {
   "id": "2129227512471581165",
@@ -2138,6 +2428,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129227512471581165"
  },
  {
+  "id": "2129252262145085640",
+  "title": "Comparison between Sonnet 5.6 and MiniMax M4",
+  "title_zh": "Sonnet 5.6与MiniMax M4同提示词对比",
+  "category": "comparison",
+  "author": {
+   "handle": "DerekNee",
+   "name": "Derek Nee"
+  },
+  "postUrl": "https://x.com/DerekNee/status/2129252262145085640",
+  "createdAt": "2026-12-05T16:31:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129252262145085640/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129252262145085640/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129252262145085640"
+ },
+ {
   "id": "2129255652820181200",
   "title": "Generation benchmark comparison between two AI models",
   "title_zh": "两款AI模型生成基准对比",
@@ -2154,6 +2462,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2129255652820181200/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129255652820181200"
+ },
+ {
+  "id": "2129263130383675870",
+  "title": "Alpine train scene comparison in Three.js",
+  "title_zh": "Three.js高山火车场景生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2129263130383675870",
+  "createdAt": "2026-12-05T17:14:24.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129263130383675870/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129263130383675870/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129263130383675870"
  },
  {
   "id": "2129266053179957563",
@@ -2174,6 +2500,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129266053179957563"
  },
  {
+  "id": "2129287162428330084",
+  "title": "A train riding on a self-building bridge",
+  "title_zh": "在自主铺设桥梁上前行的火车动画",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Lummox_eth",
+   "name": "Lummox"
+  },
+  "postUrl": "https://x.com/Lummox_eth/status/2129287162428330084",
+  "createdAt": "2026-12-05T18:49:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129287162428330084/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129287162428330084/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129287162428330084"
+ },
+ {
   "id": "2129348552446890179",
   "title": "Mechanical robot disassembly and reassembly animation",
   "title_zh": "机械机器人拆解与组装动画",
@@ -2190,6 +2534,43 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2129348552446890179/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129348552446890179"
+ },
+ {
+  "id": "2129472318925652425",
+  "title": "3D racing game code generation comparison",
+  "title_zh": "纯代码3D赛车游戏生成模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "exploraX_",
+   "name": "m0h"
+  },
+  "postUrl": "https://x.com/exploraX_/status/2129472318925652425",
+  "createdAt": "2026-12-06T07:05:39.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129472318925652425/video.mp4",
+  "promptShared": true,
+  "promptText": "🚨 MiniMax M4 vs Claude Opus 5.5\n\ni gave both models the same prompt to build a 3D racing game entirely from code, with zero external 3D assets.\n\nhere are the results. which model do you guys think did better?\n\ncheck the comments for the prompt used.",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129472318925652425/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129472318925652425"
+ },
+ {
+  "id": "2129524252688748721",
+  "title": "Freeride ski game model comparison",
+  "title_zh": "自由式滑雪游戏生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "shmopixbzn",
+   "name": "shmopix"
+  },
+  "postUrl": "https://x.com/shmopixbzn/status/2129524252688748721",
+  "createdAt": "2026-12-06T10:32:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129524252688748721/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129524252688748721/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129524252688748721"
  },
  {
   "id": "2129567873869689250",
@@ -2210,6 +2591,132 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129567873869689250"
  },
  {
+  "id": "2129666151424938087",
+  "title": "Christmas stocking rendering comparison between two models",
+  "title_zh": "两款模型生成圣诞袜效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "zuvexxx",
+   "name": "Zuvex"
+  },
+  "postUrl": "https://x.com/zuvexxx/status/2129666151424938087",
+  "createdAt": "2026-12-06T19:55:52.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129666151424938087/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129666151424938087/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129666151424938087"
+ },
+ {
+  "id": "2129720254657868210",
+  "title": "Cyberpunk samurai mech in neon rain comparison",
+  "title_zh": "霓虹雨夜赛博朋克武士机甲生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xmurasame",
+   "name": "Murasame"
+  },
+  "postUrl": "https://x.com/0xmurasame/status/2129720254657868210",
+  "createdAt": "2026-12-06T23:30:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129720254657868210/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129720254657868210/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129720254657868210"
+ },
+ {
+  "id": "2129818535442444661",
+  "title": "An interactive kitten generated in single HTML",
+  "title_zh": "单HTML文件生成的互动小猫",
+  "category": "3d-scene",
+  "author": {
+   "handle": "doe_naps",
+   "name": "Doe"
+  },
+  "postUrl": "https://x.com/doe_naps/status/2129818535442444661",
+  "createdAt": "2026-12-07T06:01:23.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129818535442444661/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129818535442444661/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129818535442444661"
+ },
+ {
+  "id": "2129849957863878872",
+  "title": "MiniMax M4 versus Opus 5.5 test",
+  "title_zh": "MiniMax M4与Opus 5.5同提示词测试对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Haleeeemahh",
+   "name": "Haleemah"
+  },
+  "postUrl": "https://x.com/Haleeeemahh/status/2129849957863878872",
+  "createdAt": "2026-12-07T08:06:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129849957863878872/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129849957863878872/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129849957863878872"
+ },
+ {
+  "id": "2129861074853728691",
+  "title": "Third-person climbing game in a single HTML file",
+  "title_zh": "单HTML文件构建的第三人称攀爬游戏",
+  "category": "game",
+  "author": {
+   "handle": "MAXdeg0",
+   "name": "MAX"
+  },
+  "postUrl": "https://x.com/MAXdeg0/status/2129861074853728691",
+  "createdAt": "2026-12-07T08:50:25.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129861074853728691/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129861074853728691/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129861074853728691"
+ },
+ {
+  "id": "2129881028734910839",
+  "title": "A Blender 3D animation scripted in Python",
+  "title_zh": "纯Python脚本生成的Blender三维动画",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Ox_NVO",
+   "name": "N VO"
+  },
+  "postUrl": "https://x.com/Ox_NVO/status/2129881028734910839",
+  "createdAt": "2026-12-07T10:09:43.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129881028734910839/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129881028734910839/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129881028734910839"
+ },
+ {
+  "id": "2129881421666037947",
+  "title": "Full 3D basketball game in Three.js",
+  "title_zh": "Three.js构建的全场3D篮球比赛游戏",
+  "category": "game",
+  "author": {
+   "handle": "alannnfx",
+   "name": "Alan"
+  },
+  "postUrl": "https://x.com/alannnfx/status/2129881421666037947",
+  "createdAt": "2026-12-07T10:11:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129881421666037947/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129881421666037947/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129881421666037947"
+ },
+ {
   "id": "2129893373221929067",
   "title": "Interactive 3D Gaussian splat environments in browser",
   "title_zh": "基于高斯泼溅的网页交互式3D场景",
@@ -2226,6 +2733,42 @@
   "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2129893373221929067/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129893373221929067"
+ },
+ {
+  "id": "2129916498680627218",
+  "title": "Day to night transition landscape scene",
+  "title_zh": "昼夜交替的自然风景三维场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "ItsmeAjayKV",
+   "name": "AJ"
+  },
+  "postUrl": "https://x.com/ItsmeAjayKV/status/2129916498680627218",
+  "createdAt": "2026-12-07T12:30:39.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129916498680627218/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129916498680627218/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129916498680627218"
+ },
+ {
+  "id": "2129925204910731555",
+  "title": "Interactive 3D Budapest simulation in the browser",
+  "title_zh": "浏览器中的可交互3D布达佩斯城市场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "alannnfx",
+   "name": "Alan"
+  },
+  "postUrl": "https://x.com/alannnfx/status/2129925204910731555",
+  "createdAt": "2026-12-07T13:05:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129925204910731555/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129925204910731555/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129925204910731555"
  },
  {
   "id": "2129928658936610978",
@@ -2569,5 +3112,41 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2130231856775987212/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2130231856775987212"
+ },
+ {
+  "id": "2130266021902823669",
+  "title": "Interactive 3D island ocean exploration in Three.js",
+  "title_zh": "Three.js与Blender制作的3D海岛航海探索",
+  "category": "game",
+  "author": {
+   "handle": "xiaomovps",
+   "name": "小墨同学"
+  },
+  "postUrl": "https://x.com/xiaomovps/status/2130266021902823669",
+  "createdAt": "2026-12-08T11:39:32.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2130266021902823669/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2130266021902823669/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2130266021902823669"
+ },
+ {
+  "id": "2130266728999637449",
+  "title": "Code-generated experimental film with custom rendering engine",
+  "title_zh": "纯代码生成的实验性短片与自制渲染引擎",
+  "category": "3d-scene",
+  "author": {
+   "handle": "manishkumar_dev",
+   "name": "Manish Kumar Shah"
+  },
+  "postUrl": "https://x.com/manishkumar_dev/status/2130266728999637449",
+  "createdAt": "2026-12-08T11:42:21.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2130266728999637449/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2130266728999637449/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2130266728999637449"
  }
 ]

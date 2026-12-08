@@ -2,15 +2,15 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-15 MiniMax M4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with M4 on SandBase Lab. New to prompting M4? Start with the [prompt guide](prompt-guide.md).
+18 MiniMax M4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with M4 on SandBase Lab. New to prompting M4? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. Some creators describe the task, some put the prompt in a reply and some only show the output: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (5)
-- [Motion graphics](#motion-graphics) (2)
+- [3D scenes](#3d-scene) (6)
+- [Motion graphics](#motion-graphics) (3)
 - [Games](#game) (1)
 - [Charts & diagrams](#data-viz) (1)
-- [Tests & comparisons](#comparison) (6)
+- [Tests & comparisons](#comparison) (7)
 
 <a id="3d-scene"></a>
 
@@ -26,6 +26,18 @@ Each entry quotes the creator's post as published on X. Some creators describe t
 我给 MiniMax M4 的只有一句话：「用 Three.js 做一个主题是《时间的尽头》的 3D 交互网页」。
 太震撼了！
 #MiniMax #MiniMaxM4
+```
+
+### A WebGPU Brass Solar System Collapsing into a Black Hole
+
+[@aijoey](https://x.com/aijoey/status/2128463470991425735) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2128463470991425735/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2128463470991425735?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+MiniMax M4 wrote the code for this. Not an AI video generator. Live WebGPU running in a browser.
+
+I asked it for a candlelit brass solar system whose mainspring snaps and collapses into a black hole. It worked out real planetary gear ratios so Mercury through Saturn actually mesh off one clock, generated the oak desk, brushed brass, and ruby bearings in code, then wrote a black hole shader that bends the 3D room behind it while loose screws get dragged into the horizon.
+
+Every frame is being calculated live.
 ```
 
 ### A 3D cutaway of a turbofan jet engine
@@ -141,6 +153,20 @@ prompt:
 以 1920×1080、60 fps 输出，配原创节拍，把关键切换落在乐句上，结尾利落收束。
 交付带声音的 MP4 成片。  
 请从头播放导出的母版，检查节拍、切镜和片尾字幕在 15 秒内完整落定。
+```
+
+### Motion video for Filament game website
+
+[@liyue_ai](https://x.com/liyue_ai/status/2128696215546257655) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2128696215546257655/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2128696215546257655?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+讲真，这效果真的太强了🥳🥳🥳
+
+用Minimax M4给我的《织物实验室》做了一个Motion Video。
+
+我只给了一句提示词：
+---
+https://play.liyue.io/filament/ 这是我的游戏主页，你可以先进去详细浏览并操作一下，可截图可二创，我想给这个游戏网站做一个Motion Video，请发挥你天才般的创意做一个炫酷，动感十足，背景音乐卡点的视频。
 ```
 
 <a id="game"></a>
@@ -270,6 +296,20 @@ MiniMax M4 和 Claude Opus 5.5实测对比！
 提示词都超简单，没有多余废话 
 
 #MiniMaxM4  #opus  #鹈鹕测试
+```
+
+### 3D racing game code generation comparison
+
+[@exploraX_](https://x.com/exploraX_/status/2129472318925652425) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2129472318925652425/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2129472318925652425?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+🚨 MiniMax M4 vs Claude Opus 5.5
+
+i gave both models the same prompt to build a 3D racing game entirely from code, with zero external 3D assets.
+
+here are the results. which model do you guys think did better?
+
+check the comments for the prompt used.
 ```
 
 ### 3D SpaceX Starship Catch Model Comparison
