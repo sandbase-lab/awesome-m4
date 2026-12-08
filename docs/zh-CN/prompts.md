@@ -2,15 +2,15 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 18 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 22 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者只描述任务，有的把提示词放在回复里，有的只展示成品，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (6)
+- [3D 场景](#3d-scene) (7)
 - [动效](#motion-graphics) (3)
-- [游戏](#game) (1)
+- [游戏](#game) (2)
 - [图表图解](#data-viz) (1)
-- [测试对比](#comparison) (7)
+- [测试对比](#comparison) (9)
 
 <a id="3d-scene"></a>
 
@@ -108,6 +108,20 @@ The video is a full Three.js scene M4 made from a single prompt. I'll put the pr
 More builds coming over the next few days 🔥
 ```
 
+### Three.js 纯代码生成的日落日式寺庙场景
+
+[@AgentSparko](https://x.com/AgentSparko/status/2129186893602419002) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129186893602419002/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129186893602419002?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Just finished this golden-hour Japanese temple in pure Three.js with MiniMax M4 ⛩✨
+
+No models, no textures — 100% code. The lighting and shadows are clean, the ground looks good from every angle, and it actually feels cinematic 🌅
+
+After the generation was done from the initial prompt I added one second prompt in which I said just "add flying dragons" and it was enough for such a dramatic change. 🐉
+
+This is the level of detail MiniMax M4 is dropping for me right now. 👀🔥
+```
+
 <a id="motion-graphics"></a>
 
 ## 动效
@@ -189,6 +203,31 @@ https://play.liyue.io/filament/ 这是我的游戏主页，你可以先进去详
 M4（代号M78）这波3D生成实力确实有点东西。
 
 #MiniMaxM4 #星月夜 #ThreeJS #AI游戏 #梵高 #国模崛起 #闫俊杰
+```
+
+### Three.js 生成的直线竞速网页游戏
+
+[@analogalok](https://x.com/analogalok/status/2128462121616978204) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128462121616978204/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128462121616978204?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Test #2 on MiniMax M4 Early Preview (medium reasoning) 
+
+Sound ON!
+
+One 15 word prompt: "Make a realistic, highly detailed drag race game for me. three.js via cdn. single html file."
+
+No web search. No sub agents. Zero downloaded 3D models, textures, or sound files.
+
+2 hours and 27 minutes later, it handed me a complete  single self contained HTML game:
+
+- Full drag strip loop: water-box burnout to heat your tires, staging beams, sportsman tree with red-light fouls, nitrous, and parachute into the sand trap
+- Career mode: 8 rivals, cash prizes, 6 upgrade trees, 8 paints, and real tuning sliders
+- Synthesized V8 audio, 4 camera angles, and Afternoon / Sunset / Night modes
+- Rivals run on the exact same physics. nothing is scripted
+
+Before delivering, it wrote 22 automated test scripts and visually inspected 52 screenshots of its own game to catch and fix bugs on its own in the minimax agent.
+
+Watch the gameplay. More details in the replies. Any crazy ideas?
 ```
 
 <a id="data-viz"></a>
@@ -298,6 +337,18 @@ MiniMax M4 和 Claude Opus 5.5实测对比！
 #MiniMaxM4  #opus  #鹈鹕测试
 ```
 
+### Three.js新加坡骑行场景模型对比
+
+[@manxlab](https://x.com/manxlab/status/2128983953239572946) · [观看](https://www.sandbase.ai/lab/media/x/m4/2128983953239572946/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2128983953239572946?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Chat GPT 6.2 Astra vs Minimax M4
+
+same prompt, bike ride around Singapore, three.js
+
+which model did a better job?
+```
+
 ### 纯代码3D赛车游戏生成模型对比
 
 [@exploraX_](https://x.com/exploraX_/status/2129472318925652425) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129472318925652425/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129472318925652425?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
@@ -310,6 +361,22 @@ i gave both models the same prompt to build a 3D racing game entirely from code,
 here are the results. which model do you guys think did better?
 
 check the comments for the prompt used.
+```
+
+### Three.js 鲁布·戈德堡机械模型对比
+
+[@askKlaus](https://x.com/askKlaus/status/2129618079151751353) · [观看](https://www.sandbase.ai/lab/media/x/m4/2129618079151751353/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2129618079151751353?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+Sonnet 5.5 mogs minimax M4 
+
+and it’s not even close
+
+ran the same prompt on both models
+
+“build a single-file html page with three.js: a rube goldberg machine on a wooden table. a steel ball rolls down a ramp, knocks over a row of dominoes, the last domino tips a lever that launches a second ball into a cup.” 
+
+prompt was test how they handled cause and effect, and sonnet was the closest.
 ```
 
 ### 3D SpaceX星舰捕获模型效果对比
