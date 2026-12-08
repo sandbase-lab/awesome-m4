@@ -3992,6 +3992,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129818535442444661"
  },
  {
+  "id": "2129819202500575437",
+  "title": "Blender and Minimax M4 render test",
+  "title_zh": "Blender 与 Minimax M4 渲染测试",
+  "category": "3d-scene",
+  "author": {
+   "handle": "kunal_twts",
+   "name": "Kunal"
+  },
+  "postUrl": "https://x.com/kunal_twts/status/2129819202500575437",
+  "createdAt": "2026-12-07T06:04:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129819202500575437/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129819202500575437/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129819202500575437"
+ },
+ {
   "id": "2129823925559247180",
   "title": "Comparison of physics and water simulation",
   "title_zh": "物理与水体场景模拟对比",
@@ -4296,6 +4314,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2129928658936610978/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129928658936610978"
+ },
+ {
+  "id": "2129931173732192345",
+  "title": "Model comparison rendering a black hole scene",
+  "title_zh": "多模型黑洞渲染效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "BreezeOg1",
+   "name": "BreezeOg"
+  },
+  "postUrl": "https://x.com/BreezeOg1/status/2129931173732192345",
+  "createdAt": "2026-12-07T13:28:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2129931173732192345/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2129931173732192345/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2129931173732192345"
  },
  {
   "id": "2129940962759823614",
@@ -4873,6 +4909,25 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/m4/2130360088762204360/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2130360088762204360"
+ },
+ {
+  "id": "2130367327464296709",
+  "title": "Voxel pagoda on a giant sea turtle",
+  "title_zh": "巨型海龟背上的体素宝塔",
+  "category": "comparison",
+  "author": {
+   "handle": "Phavorable",
+   "name": "Phavorable"
+  },
+  "postUrl": "https://x.com/Phavorable/status/2130367327464296709",
+  "createdAt": "2026-12-08T18:22:05.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/m4/2130367327464296709/video.mp4",
+  "promptShared": true,
+  "promptText": "MiniMax M4 vs Opus 5.5, same prompt, a voxel pagoda riding on the back of a giant sea turtle\n\nCherry blossoms, glowing lanterns and a baby turtle swimming alongside through pink skies\nMiniMax M4 took 25 minutes and cost $1.50\nOpus 5.5 took 55 minutes and cost $11.22\nby @Haleeeemahh",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/m4/2130367327464296709/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/m4/2130367327464296709"
  },
  {
   "id": "2130378941437247693",

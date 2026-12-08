@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 34 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 35 条 MiniMax M4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 M4 一键 **复刻**。第一次写 M4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者只描述任务，有的把提示词放在回复里，有的只展示成品，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -10,7 +10,7 @@
 - [动效](#motion-graphics) (2)
 - [游戏](#game) (3)
 - [图表图解](#data-viz) (1)
-- [测试对比](#comparison) (15)
+- [测试对比](#comparison) (16)
 
 <a id="3d-scene"></a>
 
@@ -572,6 +572,19 @@ Gemini 4 Neon built a full IMAX Starbase sunset catch with Raptor shock diamonds
 In this comparison, Gemini 4 Neon was 14.5x cheaper and 4.3x faster
 
 Imagine waiting 26 minutes for a Lego rocket 💀
+```
+
+### 巨型海龟背上的体素宝塔
+
+[@Phavorable](https://x.com/Phavorable/status/2130367327464296709) · [观看](https://www.sandbase.ai/lab/media/x/m4/2130367327464296709/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/m4/2130367327464296709?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+MiniMax M4 vs Opus 5.5, same prompt, a voxel pagoda riding on the back of a giant sea turtle
+
+Cherry blossoms, glowing lanterns and a baby turtle swimming alongside through pink skies
+MiniMax M4 took 25 minutes and cost $1.50
+Opus 5.5 took 55 minutes and cost $11.22
+by @Haleeeemahh
 ```
 
 ### 对比不同AI模型渲染羊驼毛发效果

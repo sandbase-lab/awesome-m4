@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-34 MiniMax M4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with M4 on SandBase Lab. New to prompting M4? Start with the [prompt guide](prompt-guide.md).
+35 MiniMax M4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with M4 on SandBase Lab. New to prompting M4? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. Some creators describe the task, some put the prompt in a reply and some only show the output: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -10,7 +10,7 @@ Each entry quotes the creator's post as published on X. Some creators describe t
 - [Motion graphics](#motion-graphics) (2)
 - [Games](#game) (3)
 - [Charts & diagrams](#data-viz) (1)
-- [Tests & comparisons](#comparison) (15)
+- [Tests & comparisons](#comparison) (16)
 
 <a id="3d-scene"></a>
 
@@ -572,6 +572,19 @@ Gemini 4 Neon built a full IMAX Starbase sunset catch with Raptor shock diamonds
 In this comparison, Gemini 4 Neon was 14.5x cheaper and 4.3x faster
 
 Imagine waiting 26 minutes for a Lego rocket 💀
+```
+
+### Voxel pagoda on a giant sea turtle
+
+[@Phavorable](https://x.com/Phavorable/status/2130367327464296709) · [Watch](https://www.sandbase.ai/lab/media/x/m4/2130367327464296709/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/m4/2130367327464296709?utm_source=github&utm_medium=docs&utm_campaign=awesome-m4&utm_content=prompt-index)
+
+```text
+MiniMax M4 vs Opus 5.5, same prompt, a voxel pagoda riding on the back of a giant sea turtle
+
+Cherry blossoms, glowing lanterns and a baby turtle swimming alongside through pink skies
+MiniMax M4 took 25 minutes and cost $1.50
+Opus 5.5 took 55 minutes and cost $11.22
+by @Haleeeemahh
 ```
 
 ### Rendering baby alpaca hair across AI models
